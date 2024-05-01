@@ -1,0 +1,42 @@
+First, you need to learn the spell.
+
+Open your Mns-HUB > Classes 
+
+Learn the spell you want to use (You are limited to 2 classes, and each spell has a level requirement)
+
+Now go to Mns-HUB > Hotbar
+
+Click and place your spell on the hotbar.
+
+Now you need to go into your Minecraft Keybinds if you want to change them.
+
+Press the keybind to cast the spell!
+
+
+***
+
+
+Reccomended Keybinds are something like:
+1) R
+2) F
+3) E
+4) G
+5) Shift + R
+6) Shift + F
+7) Shift + E
+8) Shift + G
+
+This way you only need 4 keyboard keys in total! 
+The last 4 spells should be long cooldown spells, buffs or other things you rarely cast.
+
+
+***
+
+
+The spell failed to cast?
+
+You will get one of these error messages:
+- No mana/energy. 
+- On Cooldown. Some spells have cooldown or work based on charges, you need to wait it out
+- Already Casting. This means you're casting a spell already
+- Banned Dimension. Some spells like teleport are disabled in the map dimension
