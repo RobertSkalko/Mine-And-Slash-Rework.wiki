@@ -36,6 +36,8 @@ The last 4 spells should be long cooldown spells, buffs or other things you rare
 The spell failed to cast?
 
 You will get one of these error messages:
+- Wrong Weapon. Most spells require a certain weapon. Fireball might require a mage weapon (Staff). An Arrow Barrage probably needs a ranged weapon (Bow)
+- Weapon has no Mine and Slash Stats/Soul. As Most of the damage of spell comes from Mine and Slash Weapon Damage Stat, it is required to have a weapon with Mns Stats to cast spells.
 - No mana/energy. 
 - On Cooldown. Some spells have cooldown or work based on charges, you need to wait it out
 - Already Casting. This means you're casting a spell already
