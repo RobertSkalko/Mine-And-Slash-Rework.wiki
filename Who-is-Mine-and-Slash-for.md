@@ -39,3 +39,12 @@ Tldr: Mine and Slash overrides combat mechanics, making other combat mods useles
 This mod is not meant to be added in as an extra thing!
 
 In other way, think of Mine and Slash as a Video game using Minecraft as the engine. 
+
+Now for what Mods go well with Mine and Slash:
+- dungeon/structure mods
+- Mob mods
+- Boss mods
+- Any Mods that have armors with non-combat utility uses
+- dimension mods
+
+In short Mine and Slash takes care of gear, stats, talents, spells, classes, endgame maps etc, but lacks certain forms of content that can be easily filled up with above mods to make a fun modpack!
