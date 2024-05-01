@@ -40,3 +40,5 @@ You will get one of these error messages:
 - On Cooldown. Some spells have cooldown or work based on charges, you need to wait it out
 - Already Casting. This means you're casting a spell already
 - Banned Dimension. Some spells like teleport are disabled in the map dimension
+
+These error messages can be disabled by going into Mns-HUB > Configs. (Note, this is not the normal Mod Config, this is a special Mns Screen for Per-Player options)
