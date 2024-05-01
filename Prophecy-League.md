@@ -1,4 +1,4 @@
-You will find altars in maps
+You will find altars in some maps. (These might not always spawn)
 
 ![ProphecyAltar](https://i.ibb.co/BfHQvMN/prophecy-altar.png)
 
