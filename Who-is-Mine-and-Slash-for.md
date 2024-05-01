@@ -9,6 +9,10 @@ The design philosophy is about creating a long progression looter game that sati
 
 And yes it can be played fully Singleplayer too!
 
+
+***
+
+
 Now for the drawbacks.
 
 Mine and Slash overrides 99% of combat mechanics!
@@ -26,6 +30,10 @@ This is the primary compatibility method of modded armor and weapons. Giving the
 
 There is also a new datapack that allows you to make vanilla stats like say Armor also provide Mine and Slash Armor.
 
+
+***
+
+
 Mods not compatible in any way:
 - Spell/Magic Mods: We couldn't find a way to make this work. The short explanation is: for Mine and Slash to function as the main form of progression, it can't allow other mods to replace it, especially if those mods don't have levels.
 
@@ -39,6 +47,10 @@ Tldr: Mine and Slash overrides combat mechanics, making other combat mods useles
 This mod is not meant to be added in as an extra thing!
 
 In other way, think of Mine and Slash as a Video game using Minecraft as the engine. 
+
+
+***
+
 
 Now for what Mods go well with Mine and Slash:
 - dungeon/structure mods
