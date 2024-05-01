@@ -1,6 +1,6 @@
 You will find altars in maps
 
-![ProphecyAltar](https://i.ibb.co/zfvbxKd/hehe.png)
+![ProphecyAltar](https://i.ibb.co/BfHQvMN/prophecy-altar.png)
 
 Right click them.
 
