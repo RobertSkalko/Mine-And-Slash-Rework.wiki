@@ -1,10 +1,10 @@
 When you kill monsters in maps, you will ocasionally find Uber Boss Fragments.
 
-![UberFragment](https://i.ibb.co/hyPgyw6/uber-fragment.png)
+![UberFragment](https://i.ibb.co/BT1sfV6/uber-fragment.png)
 
 These fragments can be combined in the normal crafting table to create the Uber Boss Map
 
-![uberBossMap](https://i.ibb.co/zHy5mwQ/uber-map.png)
+![uberBossMap](https://i.ibb.co/2MNdsKj/uber-map.png)
 
 Right click it to generate a Playable Map, and insert it normally in the Map Device
 
