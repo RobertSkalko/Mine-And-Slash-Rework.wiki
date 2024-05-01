@@ -12,6 +12,6 @@ This map is special as it will say it Contains the "Realm of" some boss.
 
 You will have to find the portal and slay the boss!
 
-![uberBossPortal](https://i.ibb.co/CvXGYj8/uber-boss-portal.png)
+![uberBossPortal](https://i.ibb.co/6Zmg4zt/uber-boss-portal.png)
 
 Inside the portal, just right click the altar to start the boss Fight
