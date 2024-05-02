@@ -1,5 +1,6 @@
-This contaings a possibly outdated list of currencies, if unsure, refer to In-game Library!
+Currencies are items that modify gear, jewels, maps etc. 
 
+This contains a possibly outdated list of currencies, if unsure, refer to In-game Library!
 The higher the weight, the more chance it will be choosen as a drop when game tries to drop a Currency item.
 
  - Orb of New Beginnings: Re-rolls a random affix into a Common Rarity Random Affix. (Weight: 1000)
