@@ -4,7 +4,7 @@ That's probably why you installed it in the first place! The zombie won't just d
 
 Anyway here's the possible loot types:
 
-- Gear
+- Gear (Armor, Weapons, Jewelry that have custom stats)
 - Souls (Items that can be applied to gear to add Mns Stats)
 - Currency (Items used for modifying Gear, Maps, Jewels etc)
 - Maps (Endgame items used to travel to the Map Dimension)
