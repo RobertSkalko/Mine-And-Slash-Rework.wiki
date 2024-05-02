@@ -1,6 +1,6 @@
 Are lootable Items that you can equip in the MnsHub > Spell Hotbar Gui to each of your spells.
 
-![hotbarSetupGuide](https://i.ibb.co/4fycxxG/hotbarsetupguide.png)
+![hotbarsetupguide](https://github.com/RobertSkalko/Mine-And-Slash-Rework/assets/12574104/b12f1177-57b5-4acf-a067-ab9d8e52ef34)
 
 To equip X amount of support gems you need:
 - a certain Player Level 
