@@ -15,4 +15,4 @@ Anyway here's the possible loot types:
 - Augment Gems (you insert these to empower your entire character)
 - Jewels (these require certain talent points to equip)
 - [Uber Fragments](https://github.com/RobertSkalko/Mine-And-Slash-Rework/wiki/Uber-Bosses) (collect enough to create an Uber Boss Map)
-- Abyssal Eyes (Unique Jewel, these drop exclusively from Uber Bosses)
+- [te](https://github.com/RobertSkalko/Mine-And-Slash-Rework/wiki/Abyssal-Eye-Unique-Jewel)Abyssal Eyes (Unique Jewel, these drop exclusively from Uber Bosses)
