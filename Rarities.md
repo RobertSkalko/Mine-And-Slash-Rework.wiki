@@ -18,3 +18,10 @@ I repeat, these rarities might be BETTER or WORSE depending on many things:
 Some Runewords are meant for the early game, maybe they're easy to craft so new players have some way of deterministic gearing.
 Or they might be super endgame Items that are mega rare like certain Uniques.
 
+
+***
+
+Mobs have some additional rarities:
+- Bosses
+- Uber Bosses
+- Summons
