@@ -13,3 +13,6 @@ For this reason, Mine and Slash provides an in-game Library in which you can sea
 This library receives all the info from the server you're playing, so it's 100% correct and should be used as reference over all other forms of wikis, guides etc!!!
 
 Note, in rare cases the In-game Library might have a bug, that's the only time it would be incorrect.
+
+This also means you should turn 99% of your questions and bug reports to the Modpack's community!
+It's impossible to recommend a Character Build if we don't even know how Mine and Slash was configured in your Modpack
