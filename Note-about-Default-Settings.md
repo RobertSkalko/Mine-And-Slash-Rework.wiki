@@ -11,3 +11,5 @@ Sometimes specifics will be shown but you should **safely assume they might be d
 For this reason, Mine and Slash provides an in-game Library in which you can search useful things to see stuff like all Unique items, all gems, what does an effect do etc.
 
 This library receives all the info from the server you're playing, so it's 100% correct and should be used as reference over all other forms of wikis, guides etc!!!
+
+Note, in rare cases the In-game Library might have a bug, that's the only time it would be incorrect.
