@@ -6,4 +6,13 @@ Anyway here's the possible loot types:
 
 - Gear
 - Souls (Items that can be applied to gear to add Mns Stats)
-- Currency 
+- Currency (Items used for modifying Gear, Maps, Jewels etc)
+- Maps (Endgame items used to travel to the Map Dimension)
+- Runes (Socketable Items that can turn your Gear into powerful Runewords)
+- Gems (Items socketable to give extra stats)
+- Loot Chests (Can contain any loot)
+- Support Gems (you can insert these to empower your Spells)
+- Augment Gems (you insert these to empower your entire character)
+- Jewels (these require certain talent points to equip)
+- [Uber Fragments](https://github.com/RobertSkalko/Mine-And-Slash-Rework/wiki/Uber-Bosses) (collect enough to create an Uber Boss Map)
+- Abyssal Eyes (Unique Jewel, these drop exclusively from Uber Bosses)
