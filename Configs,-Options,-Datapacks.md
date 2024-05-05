@@ -8,7 +8,7 @@ Then there's the Server Config- Note, the Server config is used in Singleplayer 
 
 This config controls things for all players, like droprates, certain server rules 
 
-Found in: MODPACK_FOLDER\saves\WORLD_NAME\serverconfig
+Found in: MODPACK_FOLDER\saves\WORLD_NAME\serverconfig\mmorpg-server.toml
 
 Datapacks are vanilla minecraft way of allowing in-depth configuration and content creation with Minecraft, in short they are basically a bunch of Json files.
 
