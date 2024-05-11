@@ -8,6 +8,10 @@ Now go to Mns-HUB > Hotbar
 
 Click and place your spell on the hotbar.
 
+![hotbarsetupguide](https://github.com/RobertSkalko/Mine-And-Slash-Rework/assets/12574104/d2d9ddc0-ce16-4251-af4e-6e38455dafac)
+
+Click the Big plus button, then choose your spell.
+
 Now you need to go into your Minecraft Keybinds if you want to change them.
 
 Press the keybind to cast the spell!
