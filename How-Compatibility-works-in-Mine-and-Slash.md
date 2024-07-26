@@ -5,6 +5,7 @@ Compatibility with other mods is done in a few different ways:
 - The damage a mob deals is automatically turned to scale with MNS damage system
 - Players need to attack using a MNS approved system: BASIC ATTACKS or MNS SPELLS.
 - Basic attacks require a weapon with MNS stat souls you can wield
+- For a basic attack to deal damage, it needs to pass a "Damage validity check" noted in the weapon's MNS datapack
 - Weapons, armors etc are mostly automatically classified into MNS gear types, and Stat souls can be applied to them
 - Vanilla Enchants/attributes/stats can be allowed to give MNS stats with "Stat Compat" MNS datapacks
 - Vanilla and mod stats/enchants that affect entity vs entity damage will be ignored, refer to Stat Compat datapacks above
