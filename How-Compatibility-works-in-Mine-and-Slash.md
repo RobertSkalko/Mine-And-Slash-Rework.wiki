@@ -13,6 +13,8 @@ Compatibility with other mods is done in a few different ways:
 - Dimensions can be given level ranges with Dimension MNS datapacks
 - Spell mods are currently incompatible (A way of compat is being discussed currently)
 
+Most of the compatibility ways for MNS is to turn the other mods to work with MNS systems. MNS does not try to be a generic mod you can place into any modpack. 
+
 Good mods to pair with MNS:
 - Mob mods
 - Dimension mods
