@@ -1,4 +1,4 @@
-First, you need to learn the spell.
+## First, you need to learn the spell.
 
 Open your Mns-HUB > Classes 
 
@@ -20,7 +20,7 @@ Press the keybind to cast the spell!
 ***
 
 
-Reccomended Keybinds are something like:
+## Reccomended Keybinds are something like:
 1) R
 2) F
 3) E
@@ -37,7 +37,7 @@ The last 4 spells should be long cooldown spells, buffs or other things you rare
 ***
 
 
-The spell failed to cast?
+## The spell failed to cast?
 
 You will get one of these error messages:
 - Wrong Weapon. Most spells require a certain weapon. Fireball might require a mage weapon (Staff). An Arrow Barrage probably needs a ranged weapon (Bow)
