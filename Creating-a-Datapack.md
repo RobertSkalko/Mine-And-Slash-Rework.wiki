@@ -11,3 +11,9 @@ You will create a folder of the same name in your datapack like mmorpg_runeword 
 4) With this json, you will want to rename the file name and then open it up and edit the `id` field to be the same as the filename (USE ALL LOWERCASE LETTERS)
 
 5) Now you're free to edit the json to your liking, edit the stats a runeword gives, what runes are needed for it and so on. 
+
+6) Boot the game again, if you find ingame chat message telling you about datapack errors, read the log file for more info how to fix them, if no errors are found, continue
+
+7) Test your datapacks by cheating! Using commands I mean. If you created a new gear type, then you can try doing /mine_and_slash give gear to give yourself the gear type. If your gear type is there continue
+
+8) You will notice your gear or whatever is not named correctly. Go here and learn how to make a lang file: https://minecraft.wiki/w/Tutorials/Creating_a_resource_pack . That way your "gear.testblabla" will become "Your gear name"
