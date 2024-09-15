@@ -17,3 +17,6 @@ You will create a folder of the same name in your datapack like mmorpg_runeword 
 7) Test your datapacks by cheating! Using commands I mean. If you created a new gear type, then you can try doing /mine_and_slash give gear to give yourself the gear type. If your gear type is there continue
 
 8) You will notice your gear or whatever is not named correctly. Go here and learn how to make a lang file: https://minecraft.wiki/w/Tutorials/Creating_a_resource_pack . That way your "gear.testblabla" will become "Your gear name"
+
+WARNING:
+If you have found a bug you might be asked to reproduce the bug without custom datapacks. To do this just download gdlauncher, create a new instance and install mine and slash. The datapack error checking system isn't perfect and it's possible to create a faulty datapack without any errors
